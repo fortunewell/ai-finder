@@ -1,1 +1,245 @@
-(()=>{const d=window.AI_TOOLS;let q='',cat='all',price='all',sort='az',limit=16;const $=x=>document.getElementById(x);const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function render(){let cats=[...new Set(d.map(x=>x.category))];$('cats').innerHTML=cats.map(c=>`<button class="cat ${cat===c?'active':''}" data-cat="${esc(c)}"><b>${esc(c)}</b><small>${d.filter(x=>x.category===c).length} tools</small></button>`).join('');let a=d.filter(x=>(!q||(`${x.name} ${x.category} ${x.description}`).toLowerCase().includes(q))&&(cat==='all'||x.category===cat)&&(price==='all'||x.pricing===price));a.sort((x,y)=>sort==='za'?y.name.localeCompare(x.name):x.name.localeCompare(y.name));$('tools').innerHTML=a.slice(0,limit).map(x=>`<article class="tool"><span class="tag">${esc(x.category)} · ${esc(x.pricing)}</span><h3>${esc(x.name)}</h3><p>${esc(x.description)}</p><a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">Visit website ↗</a></article>`).join('');$('summary').textContent=q?`Search results for “${q}”`:cat==='all'?'Browse our AI tool directory.':`Tools in ${cat}`;$('count').textContent=`Showing ${Math.min(limit,a.length)} of ${a.length} tools`;$('more').hidden=limit>=a.length;$('empty').hidden=a.length>0} $('searchForm').onsubmit=e=>{e.preventDefault();q=$('search').value.toLowerCase().trim();limit=16;render()};$('search').oninput=e=>{q=e.target.value.toLowerCase().trim();limit=16;render()};$('cats').onclick=e=>{let b=e.target.closest('[data-cat]');if(b){cat=cat===b.dataset.cat?'all':b.dataset.cat;limit=16;render()}};$('price').onchange=e=>{price=e.target.value;limit=16;render()};$('sort').onchange=e=>{sort=e.target.value;render()};$('clear').onclick=()=>{q='';cat='all';price='all';limit=16;$('search').value='';$('price').value='all';render()};$('more').onclick=()=>{limit+=16;render()};$('year').textContent=new Date().getFullYear();render()})();
+
+(() => {
+  'use strict';
+
+  const tools = Array.isArray(window.AI_TOOLS)
+    ? window.AI_TOOLS
+    : [];
+
+  let query = '';
+  let category = 'all';
+  let pricing = 'all';
+  let sorting = 'az';
+  let limit = 16;
+
+  const $ = id => document.getElementById(id);
+
+  const elements = {
+    form: $('searchForm'),
+    search: $('search'),
+    categories: $('cats'),
+    price: $('price'),
+    sort: $('sort'),
+    clear: $('clear'),
+    summary: $('summary'),
+    tools: $('tools'),
+    count: $('count'),
+    more: $('more'),
+    empty: $('empty'),
+    year: $('year')
+  };
+
+  const escapeHTML = value =>
+    String(value ?? '').replace(/[&<>"']/g, char => ({
+      '&': '&amp;',
+      '<': '&lt;',
+      '>': '&gt;',
+      '"': '&quot;',
+      "'": '&#39;'
+    })[char]);
+
+  const validTools = tools.filter(tool =>
+    tool &&
+    typeof tool.name === 'string' &&
+    typeof tool.category === 'string' &&
+    typeof tool.description === 'string'
+  );
+
+  function safeURL(value) {
+    try {
+      const url = new URL(value);
+      return ['https:', 'http:'].includes(url.protocol)
+        ? url.href
+        : '';
+    } catch {
+      return '';
+    }
+  }
+
+  function renderCategories() {
+    const categories = [
+      ...new Set(validTools.map(tool => tool.category))
+    ].sort((a, b) => a.localeCompare(b));
+
+    elements.categories.innerHTML = categories.map(cat => {
+      const selected = category === cat;
+
+      const total = validTools.filter(
+        tool => tool.category === cat
+      ).length;
+
+      return `
+        <button
+          type="button"
+          class="cat ${selected ? 'active' : ''}"
+          data-cat="${escapeHTML(cat)}"
+          aria-pressed="${selected}"
+        >
+          <b>${escapeHTML(cat)}</b>
+          <small>${total} tools</small>
+        </button>
+      `;
+    }).join('');
+  }
+
+  function renderTools() {
+    let results = validTools.filter(tool => {
+      const matchesQuery = !query ||
+        `${tool.name} ${tool.category} ${tool.description}`
+          .toLowerCase()
+          .includes(query);
+
+      const matchesCategory =
+        category === 'all' || tool.category === category;
+
+      const matchesPrice =
+        pricing === 'all' || tool.pricing === pricing;
+
+      return matchesQuery && matchesCategory && matchesPrice;
+    });
+
+    results.sort((a, b) =>
+      sorting === 'za'
+        ? b.name.localeCompare(a.name)
+        : a.name.localeCompare(b.name)
+    );
+
+    const visible = results.slice(0, limit);
+
+    elements.tools.innerHTML = visible.map(tool => {
+      const url = safeURL(tool.url);
+
+      return `
+        <article class="tool">
+          <span class="tag">
+            ${escapeHTML(tool.category)} ·
+            ${escapeHTML(tool.pricing || 'Pricing unknown')}
+          </span>
+
+          <h3>${escapeHTML(tool.name)}</h3>
+
+          <p>${escapeHTML(tool.description)}</p>
+
+          ${
+            url
+              ? `<a href="${escapeHTML(url)}"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                   Visit website ↗
+                 </a>`
+              : '<span class="tag">Website link unavailable</span>'
+          }
+        </article>
+      `;
+    }).join('');
+
+    elements.summary.textContent = query
+      ? `Search results for "${query}"`
+      : category === 'all'
+        ? 'Browse our AI tool directory.'
+        : `Tools in ${category}`;
+
+    elements.count.textContent =
+      `Showing ${visible.length} of ${results.length} tools`;
+
+    elements.more.hidden = visible.length >= results.length;
+    elements.empty.hidden = results.length > 0;
+  }
+
+  function render() {
+    renderCategories();
+    renderTools();
+  }
+
+  function resetFilters() {
+    query = '';
+    category = 'all';
+    pricing = 'all';
+    sorting = 'az';
+    limit = 16;
+
+    elements.search.value = '';
+    elements.price.value = 'all';
+    elements.sort.value = 'az';
+
+    render();
+  }
+
+  // Search form
+  elements.form.addEventListener('submit', event => {
+    event.preventDefault();
+
+    query = elements.search.value.toLowerCase().trim();
+    limit = 16;
+
+    render();
+  });
+
+  // Live search
+  elements.search.addEventListener('input', event => {
+    query = event.target.value.toLowerCase().trim();
+    limit = 16;
+
+    render();
+  });
+
+  // Category selection
+  elements.categories.addEventListener('click', event => {
+    const button = event.target.closest('[data-cat]');
+
+    if (!button) return;
+
+    category = category === button.dataset.cat
+      ? 'all'
+      : button.dataset.cat;
+
+    limit = 16;
+
+    render();
+  });
+
+  // Pricing filter
+  elements.price.addEventListener('change', event => {
+    pricing = event.target.value;
+    limit = 16;
+
+    render();
+  });
+
+  // Sorting
+  elements.sort.addEventListener('change', event => {
+    sorting = event.target.value;
+
+    render();
+  });
+
+  // Clear filters
+  elements.clear.addEventListener('click', resetFilters);
+
+  // Load more tools
+  elements.more.addEventListener('click', () => {
+    limit += 16;
+
+    renderTools();
+  });
+
+  // Automatic copyright year
+  if (elements.year) {
+    elements.year.textContent = new Date().getFullYear();
+  }
+
+  // Missing data protection
+  if (!validTools.length) {
+    elements.tools.textContent =
+      'The AI tool directory is temporarily unavailable. Please try again later.';
+
+    elements.count.textContent = '0 tools available';
+    elements.more.hidden = true;
+    elements.empty.hidden = false;
+
+    return;
+  }
+
+  render();
+
+})();
