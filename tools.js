@@ -199,3 +199,203 @@ window.AI_TOOLS = [
     pricing: "Freemium",
     description: "A collection of AI-powered Canva features for generating images, designing graphics and creating visual content."
   },
+  {
+    id: 26,
+    name: "Microsoft Designer",
+    category: "Image Generation",
+    url: "https://designer.microsoft.com/",
+    pricing: "Freemium",
+    description: "An AI-powered design tool for creating social media graphics, invitations, posters and other visual content from prompts."
+  },
+  {
+    id: 27,
+    name: "Playground AI",
+    category: "Image Generation",
+    url: "https://playground.com/",
+    pricing: "Freemium",
+    description: "An AI image creation platform for producing illustrations, design concepts and creative visuals."
+  },
+  {
+    id: 28,
+    name: "Krea AI",
+    category: "Image Generation",
+    url: "https://www.krea.ai/",
+    pricing: "Freemium",
+    description: "A creative AI platform for generating and enhancing images, exploring visual styles and developing design concepts."
+  },
+  {
+    id: 29,
+    name: "DreamStudio",
+    category: "Image Generation",
+    url: "https://dreamstudio.ai/",
+    pricing: "Paid",
+    description: "A text-to-image interface for creating artwork and visual concepts using Stability AI image-generation technology."
+  },
+  {
+    id: 30,
+    name: "NightCafe",
+    category: "Image Generation",
+    url: "https://creator.nightcafe.studio/",
+    pricing: "Freemium",
+    description: "An AI art platform where users can create images in different artistic styles and explore a community of creators."
+  },
+  {
+    id: 31,
+    name: "DALL-E",
+    category: "Image Editing",
+    url: "https://openai.com/dall-e-3/",
+    pricing: "Paid",
+    description: "OpenAI's image-generation technology for creating original pictures and visual concepts from text descriptions."
+  },
+  {
+    id: 32,
+    name: "Recraft",
+    category: "Image Editing",
+    url: "https://www.recraft.ai/",
+    pricing: "Freemium",
+    description: "An AI design platform for creating and editing illustrations, icons, vector graphics and brand visuals."
+  },
+  {
+    id: 33,
+    name: "Remove.bg",
+    category: "Image Editing",
+    url: "https://www.remove.bg/",
+    pricing: "Freemium",
+    description: "An automatic background-removal tool that separates subjects from image backgrounds in seconds."
+  },
+  {
+    id: 34,
+    name: "Cleanup Pictures",
+    category: "Image Editing",
+    url: "https://cleanup.pictures/",
+    pricing: "Freemium",
+    description: "An image-cleanup tool for removing unwanted objects, people and distractions from photographs."
+  },
+  {
+    id: 35,
+    name: "Clipdrop",
+    category: "Image Editing",
+    url: "https://clipdrop.co/",
+    pricing: "Freemium",
+    description: "A collection of AI image tools for removing backgrounds, cleaning pictures, relighting images and improving visuals."
+  },
+  {
+    id: 36,
+    name: "Photoroom",
+    category: "Image Editing",
+    url: "https://www.photoroom.com/",
+    pricing: "Freemium",
+    description: "An AI photo editor for removing backgrounds and creating polished product images and marketing visuals."
+  },
+  {
+    id: 37,
+    name: "Upscayl",
+    category: "Image Editing",
+    url: "https://upscayl.org/",
+    pricing: "Free",
+    description: "A free and open-source AI image upscaler that increases image resolution while improving visual detail."
+  },
+  {
+    id: 38,
+    name: "Let's Enhance",
+    category: "Image Editing",
+    url: "https://letsenhance.io/",
+    pricing: "Freemium",
+    description: "An AI image-enhancement service for enlarging pictures, improving resolution and preparing images for different uses."
+  },
+  {
+    id: 39,
+    name: "Topaz Labs",
+    category: "Image Editing",
+    url: "https://www.topazlabs.com/",
+    pricing: "Paid",
+    description: "A suite of AI-powered photo and video enhancement tools for sharpening details, reducing noise and improving quality."
+  },
+  {
+    id: 40,
+    name: "Magnific AI",
+    category: "Image Editing",
+    url: "https://magnific.ai/",
+    pricing: "Paid",
+    description: "An AI image upscaler and enhancer that adds visual detail and increases the resolution of images."
+  },
+  {
+    id: 41,
+    name: "Runway",
+    category: "Video Generation",
+    url: "https://runwayml.com/",
+    pricing: "Freemium",
+    description: "An AI creative platform for generating video clips, transforming footage and experimenting with visual effects."
+  },
+  {
+    id: 42,
+    name: "Pika",
+    category: "Video Generation",
+    url: "https://pika.art/",
+    pricing: "Freemium",
+    description: "An AI video-generation tool that turns prompts and images into short animated video clips."
+  },
+  {
+    id: 43,
+    name: "Luma Dream Machine",
+    category: "Video Generation",
+    url: "https://lumalabs.ai/dream-machine",
+    pricing: "Freemium",
+    description: "An AI video tool for generating cinematic clips from text prompts and images."
+  },
+  {
+    id: 44,
+    name: "Synthesia",
+    category: "Video Generation",
+    url: "https://www.synthesia.io/",
+    pricing: "Freemium",
+    description: "An AI video platform for creating presenter-style videos with digital avatars and generated narration."
+  },
+  {
+    id: 45,
+    name: "HeyGen",
+    category: "Video Generation",
+    url: "https://www.heygen.com/",
+    pricing: "Freemium",
+    description: "An AI video creator for producing avatar videos, translated content and videos with generated presenters."
+  },
+  {
+    id: 46,
+    name: "InVideo AI",
+    category: "Video Generation",
+    url: "https://invideo.io/",
+    pricing: "Freemium",
+    description: "An AI video creation platform that helps turn written prompts and scripts into edited videos."
+  },
+  {
+    id: 47,
+    name: "Sora",
+    category: "Video Generation",
+    url: "https://sora.com/",
+    pricing: "Paid",
+    description: "OpenAI's video-generation tool for creating and transforming video scenes using text and visual inputs."
+  },
+  {
+    id: 48,
+    name: "Google Veo",
+    category: "Video Generation",
+    url: "https://deepmind.google/models/veo/",
+    pricing: "Paid",
+    description: "Google's generative video model for producing video scenes from text prompts and image references."
+  },
+  {
+    id: 49,
+    name: "Kling AI",
+    category: "Video Generation",
+    url: "https://klingai.com/",
+    pricing: "Freemium",
+    description: "An AI video-generation platform for creating clips from text prompts and images."
+  },
+  {
+    id: 50,
+    name: "PixVerse",
+    category: "Video Generation",
+    url: "https://pixverse.ai/",
+    pricing: "Freemium",
+    description: "An AI video creation platform for generating animated clips and visual effects from prompts and images."
+  },
