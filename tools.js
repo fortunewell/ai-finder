@@ -399,3 +399,203 @@ window.AI_TOOLS = [
     pricing: "Freemium",
     description: "An AI video creation platform for generating animated clips and visual effects from prompts and images."
   },
+  {
+    id: 51,
+    name: "VEED",
+    category: "Video Editing",
+    url: "https://www.veed.io/",
+    pricing: "Freemium",
+    description: "An online video editor with AI features for subtitles, transcription, background removal and creating social media videos."
+  },
+  {
+    id: 52,
+    name: "Descript",
+    category: "Video Editing",
+    url: "https://www.descript.com/",
+    pricing: "Freemium",
+    description: "A video and audio editor that lets users edit recordings by changing their transcripts and using AI-powered tools."
+  },
+  {
+    id: 53,
+    name: "OpusClip",
+    category: "Video Editing",
+    url: "https://www.opus.pro/",
+    pricing: "Freemium",
+    description: "An AI video repurposing tool that finds engaging moments in longer videos and turns them into short clips."
+  },
+  {
+    id: 54,
+    name: "Captions",
+    category: "Video Editing",
+    url: "https://www.captions.ai/",
+    pricing: "Freemium",
+    description: "An AI video editing app for adding captions, improving recordings and creating polished talking-head videos."
+  },
+  {
+    id: 55,
+    name: "Kapwing",
+    category: "Video Editing",
+    url: "https://www.kapwing.com/",
+    pricing: "Freemium",
+    description: "An online video editor with AI tools for subtitles, resizing, translation and creating content for social platforms."
+  },
+  {
+    id: 56,
+    name: "Wisecut",
+    category: "Video Editing",
+    url: "https://www.wisecut.video/",
+    pricing: "Freemium",
+    description: "An AI video editor that helps remove silences, create subtitles and make spoken videos more concise."
+  },
+  {
+    id: 57,
+    name: "Vidyo.ai",
+    category: "Video Editing",
+    url: "https://vidyo.ai/",
+    pricing: "Freemium",
+    description: "A video repurposing tool that helps turn long recordings into shorter clips for social media."
+  },
+  {
+    id: 58,
+    name: "Filmora",
+    category: "Video Editing",
+    url: "https://filmora.wondershare.com/",
+    pricing: "Freemium",
+    description: "A video editing application with AI-assisted features for editing footage, generating captions and enhancing videos."
+  },
+  {
+    id: 59,
+    name: "Vizard",
+    category: "Video Editing",
+    url: "https://vizard.ai/",
+    pricing: "Freemium",
+    description: "An AI-powered video editor that converts long videos into shorter, shareable clips."
+  },
+  {
+    id: 60,
+    name: "Gling",
+    category: "Video Editing",
+    url: "https://www.gling.ai/",
+    pricing: "Freemium",
+    description: "An AI video editing tool designed to identify and remove unwanted pauses and mistakes from talking videos."
+  },
+  {
+    id: 61,
+    name: "ElevenLabs",
+    category: "Audio & Voice",
+    url: "https://elevenlabs.io/",
+    pricing: "Freemium",
+    description: "An AI audio platform for realistic text-to-speech, voice generation, dubbing and audio production."
+  },
+  {
+    id: 62,
+    name: "Suno",
+    category: "Audio & Voice",
+    url: "https://suno.com/",
+    pricing: "Freemium",
+    description: "An AI music-generation platform that creates songs with vocals and instrumentals from written descriptions."
+  },
+  {
+    id: 63,
+    name: "Udio",
+    category: "Audio & Voice",
+    url: "https://www.udio.com/",
+    pricing: "Freemium",
+    description: "An AI music creation tool for generating songs and experimenting with different musical styles."
+  },
+  {
+    id: 64,
+    name: "Murf AI",
+    category: "Audio & Voice",
+    url: "https://murf.ai/",
+    pricing: "Freemium",
+    description: "An AI voice generator for creating voiceovers for presentations, advertisements, tutorials and videos."
+  },
+  {
+    id: 65,
+    name: "PlayHT",
+    category: "Audio & Voice",
+    url: "https://play.ht/",
+    pricing: "Freemium",
+    description: "An AI text-to-speech platform for converting written text into natural-sounding speech."
+  },
+  {
+    id: 66,
+    name: "Adobe Podcast",
+    category: "Audio & Voice",
+    url: "https://podcast.adobe.com/",
+    pricing: "Freemium",
+    description: "Adobe's audio tools for improving spoken recordings, reducing background noise and preparing podcast audio."
+  },
+  {
+    id: 67,
+    name: "Krisp",
+    category: "Audio & Voice",
+    url: "https://krisp.ai/",
+    pricing: "Freemium",
+    description: "An AI-powered noise-cancellation tool that reduces background sounds during calls and online meetings."
+  },
+  {
+    id: 68,
+    name: "Auphonic",
+    category: "Audio & Voice",
+    url: "https://auphonic.com/",
+    pricing: "Freemium",
+    description: "An automated audio post-production service that balances volume, reduces noise and improves recordings."
+  },
+  {
+    id: 69,
+    name: "Soundraw",
+    category: "Audio & Voice",
+    url: "https://soundraw.io/",
+    pricing: "Paid",
+    description: "An AI music generator for creating and customising background music for videos and other creative projects."
+  },
+  {
+    id: 70,
+    name: "Whisper",
+    category: "Audio & Voice",
+    url: "https://github.com/openai/whisper",
+    pricing: "Free",
+    description: "OpenAI's open-source speech recognition system for transcribing audio into text and supporting multiple languages."
+  },
+  {
+    id: 71,
+    name: "GitHub Copilot",
+    category: "Coding",
+    url: "https://github.com/features/copilot",
+    pricing: "Freemium",
+    description: "An AI coding assistant that suggests code, explains programming concepts and helps developers work inside supported editors."
+  },
+  {
+    id: 72,
+    name: "Cursor",
+    category: "Coding",
+    url: "https://cursor.com/",
+    pricing: "Freemium",
+    description: "An AI-powered code editor that helps developers understand codebases, generate code and make changes using natural language."
+  },
+  {
+    id: 73,
+    name: "Windsurf",
+    category: "Coding",
+    url: "https://windsurf.com/",
+    pricing: "Freemium",
+    description: "An AI-assisted development environment designed to help developers write, understand and modify software."
+  },
+  {
+    id: 74,
+    name: "Replit",
+    category: "Coding",
+    url: "https://replit.com/",
+    pricing: "Freemium",
+    description: "An online development platform with AI tools for building, testing and deploying applications."
+  },
+  {
+    id: 75,
+    name: "Codeium",
+    category: "Coding",
+    url: "https://codeium.com/",
+    pricing: "Freemium",
+    description: "An AI coding assistant that provides code completions and development support in compatible editors."
+  },
