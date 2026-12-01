@@ -599,3 +599,204 @@ window.AI_TOOLS = [
     pricing: "Freemium",
     description: "An AI coding assistant that provides code completions and development support in compatible editors."
   },
+  {
+    id: 76,
+    name: "v0",
+    category: "Coding",
+    url: "https://v0.app/",
+    pricing: "Freemium",
+    description: "An AI-powered development tool that generates user interfaces and application code from natural-language prompts."
+  },
+  {
+    id: 77,
+    name: "Bolt.new",
+    category: "Coding",
+    url: "https://bolt.new/",
+    pricing: "Freemium",
+    description: "An AI website and application builder that helps users create and run projects from written instructions."
+  },
+  {
+    id: 78,
+    name: "Lovable",
+    category: "Coding",
+    url: "https://lovable.dev/",
+    pricing: "Freemium",
+    description: "An AI-powered app builder for creating websites and web applications through natural-language conversations."
+  },
+  {
+    id: 79,
+    name: "Tabnine",
+    category: "Coding",
+    url: "https://www.tabnine.com/",
+    pricing: "Freemium",
+    description: "An AI coding assistant that provides code suggestions, completions and programming support."
+  },
+  {
+    id: 80,
+    name: "Sourcegraph Cody",
+    category: "Coding",
+    url: "https://sourcegraph.com/cody",
+    pricing: "Freemium",
+    description: "An AI coding assistant designed to help developers understand codebases, search code and generate programming suggestions."
+  },
+  {
+    id: 81,
+    name: "Perplexity",
+    category: "Research",
+    url: "https://www.perplexity.ai/",
+    pricing: "Freemium",
+    description: "An AI-powered answer engine that researches questions and presents responses with links to supporting sources."
+  },
+  {
+    id: 82,
+    name: "Phind",
+    category: "Research",
+    url: "https://www.phind.com/",
+    pricing: "Freemium",
+    description: "An AI search and research assistant originally focused on technical questions and developer problem-solving."
+  },
+  {
+    id: 83,
+    name: "Elicit",
+    category: "Research",
+    url: "https://elicit.com/",
+    pricing: "Freemium",
+    description: "An AI research assistant that helps users find academic papers, extract findings and organise literature reviews."
+  },
+  {
+    id: 84,
+    name: "Consensus",
+    category: "Research",
+    url: "https://consensus.app/",
+    pricing: "Freemium",
+    description: "An AI research search engine that helps users explore scientific papers and evidence related to their questions."
+  },
+  {
+    id: 85,
+    name: "scite",
+    category: "Research",
+    url: "https://scite.ai/",
+    pricing: "Freemium",
+    description: "A research platform that helps users examine scientific citations and see how publications are supported or challenged."
+  },
+  {
+    id: 86,
+    name: "Semantic Scholar",
+    category: "Research",
+    url: "https://www.semanticscholar.org/",
+    pricing: "Free",
+    description: "An AI-powered academic search engine for discovering scientific papers, authors and research topics."
+  },
+  {
+    id: 87,
+    name: "Research Rabbit",
+    category: "Research",
+    url: "https://www.researchrabbit.ai/",
+    pricing: "Free",
+    description: "A research discovery tool that helps users explore related academic papers, authors and citation networks."
+  },
+  {
+    id: 88,
+    name: "NotebookLM",
+    category: "Research",
+    url: "https://notebooklm.google.com/",
+    pricing: "Free",
+    description: "Google's AI research assistant that analyses uploaded sources and helps users summarise and explore their contents."
+  },
+  {
+    id: 89,
+    name: "Scholarcy",
+    category: "Research",
+    url: "https://www.scholarcy.com/",
+    pricing: "Freemium",
+    description: "An AI reading tool that summarises research papers and extracts important information into structured summaries."
+  },
+  {
+    id: 90,
+    name: "ChatPDF",
+    category: "Research",
+    url: "https://www.chatpdf.com/",
+    pricing: "Freemium",
+    description: "An AI document assistant that lets users ask questions about PDF files and receive answers based on their contents."
+  },
+  {
+    id: 91,
+    name: "HubSpot",
+    category: "Business",
+    url: "https://www.hubspot.com/",
+    pricing: "Freemium",
+    description: "A customer relationship management platform with AI features for marketing, sales, customer service and business operations."
+  },
+  {
+    id: 92,
+    name: "AdCreative.ai",
+    category: "Business",
+    url: "https://www.adcreative.ai/",
+    pricing: "Paid",
+    description: "An AI advertising platform for generating creative assets and marketing materials for digital campaigns."
+  },
+  {
+    id: 93,
+    name: "Surfer SEO",
+    category: "Business",
+    url: "https://surferseo.com/",
+    pricing: "Paid",
+    description: "An SEO content optimisation platform that helps users research keywords and improve web pages for search visibility."
+  },
+  {
+    id: 94,
+    name: "Semrush",
+    category: "Business",
+    url: "https://www.semrush.com/",
+    pricing: "Freemium",
+    description: "A digital marketing platform for keyword research, competitor analysis, website audits and search engine optimisation."
+  },
+  {
+    id: 95,
+    name: "Airtable",
+    category: "Business",
+    url: "https://www.airtable.com/",
+    pricing: "Freemium",
+    description: "A flexible database and workflow platform with AI features for organising information and automating business processes."
+  },
+  {
+    id: 96,
+    name: "Fathom",
+    category: "Business",
+    url: "https://fathom.video/",
+    pricing: "Freemium",
+    description: "An AI meeting assistant that records, transcribes and summarises online meetings."
+  },
+  {
+    id: 97,
+    name: "Tome",
+    category: "Business",
+    url: "https://tome.app/",
+    pricing: "Freemium",
+    description: "A presentation and storytelling platform historically known for AI-assisted visual narratives. Check its current product offering before use."
+  },
+  {
+    id: 98,
+    name: "Fireflies.ai",
+    category: "Business",
+    url: "https://fireflies.ai/",
+    pricing: "Freemium",
+    description: "An AI meeting assistant that transcribes conversations, summarises discussions and helps teams search meeting records."
+  },
+  {
+    id: 99,
+    name: "Otter.ai",
+    category: "Business",
+    url: "https://otter.ai/",
+    pricing: "Freemium",
+    description: "An AI transcription service that creates searchable notes and summaries from meetings and conversations."
+  },
+  {
+    id: 100,
+    name: "Durable",
+    category: "Business",
+    url: "https://durable.co/",
+    pricing: "Freemium",
+    description: "An AI website builder designed to help small businesses create websites and manage basic business tools."
+  }
+];
