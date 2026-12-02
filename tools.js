@@ -798,5 +798,407 @@ window.AI_TOOLS = [
     url: "https://durable.co/",
     pricing: "Freemium",
     description: "An AI website builder designed to help small businesses create websites and manage basic business tools."
+  },
+  
+  {
+    id: 101,
+    name: "Writesonic",
+    category: "Writing & Content",
+    url: "https://writesonic.com/",
+    pricing: "Freemium",
+    description: "AI-powered writing and content creation for articles, marketing copy and SEO."
+  },
+  {
+    id: 102,
+    name: "Copy.ai",
+    category: "Writing & Content",
+    url: "https://www.copy.ai/",
+    pricing: "Freemium",
+    description: "Creates marketing copy, sales content and business communications using AI."
+  },
+  {
+    id: 103,
+    name: "Rytr",
+    category: "Writing & Content",
+    url: "https://rytr.me/",
+    pricing: "Freemium",
+    description: "AI writing assistant for emails, blogs, advertisements and other content."
+  },
+  {
+    id: 104,
+    name: "Anyword",
+    category: "Writing & Content",
+    url: "https://www.anyword.com/",
+    pricing: "Paid",
+    description: "AI copywriting platform for creating and optimizing marketing messages."
+  },
+  {
+    id: 105,
+    name: "Wordtune",
+    category: "Writing & Content",
+    url: "https://www.wordtune.com/",
+    pricing: "Freemium",
+    description: "Rewrites, improves and summarizes written content with AI."
+  },
+  {
+    id: 106,
+    name: "QuillBot",
+    category: "Writing & Content",
+    url: "https://quillbot.com/",
+    pricing: "Freemium",
+    description: "AI paraphrasing, grammar checking and summarization tools."
+  },
+  {
+    id: 107,
+    name: "Sudowrite",
+    category: "Writing & Content",
+    url: "https://sudowrite.com/",
+    pricing: "Paid",
+    description: "AI writing assistant designed for fiction writers and storytellers."
+  },
+  {
+    id: 108,
+    name: "NovelAI",
+    category: "Writing & Content",
+    url: "https://novelai.net/",
+    pricing: "Paid",
+    description: "AI-assisted storytelling and creative writing platform."
+  },
+  {
+    id: 109,
+    name: "HyperWrite",
+    category: "Writing & Content",
+    url: "https://www.hyperwriteai.com/",
+    pricing: "Freemium",
+    description: "AI writing assistant for research, drafting and everyday writing tasks."
+  },
+  {
+    id: 110,
+    name: "Smodin",
+    category: "Writing & Content",
+    url: "https://smodin.io/",
+    pricing: "Freemium",
+    description: "AI tools for writing, rewriting, summarizing and research assistance."
+  },
+  {
+    id: 111,
+    name: "Ideogram",
+    category: "Image Generation",
+    url: "https://ideogram.ai/",
+    pricing: "Freemium",
+    description: "Generates images and designs with strong text rendering capabilities."
+  },
+  {
+    id: 112,
+    name: "Playground AI",
+    category: "Image Generation",
+    url: "https://playground.com/",
+    pricing: "Freemium",
+    description: "AI image creation and visual design platform."
+  },
+  {
+    id: 113,
+    name: "NightCafe",
+    category: "Image Generation",
+    url: "https://nightcafe.studio/",
+    pricing: "Freemium",
+    description: "Creates AI artwork using different image-generation models."
+  },
+  {
+    id: 114,
+    name: "Artbreeder",
+    category: "Image Generation",
+    url: "https://www.artbreeder.com/",
+    pricing: "Freemium",
+    description: "Creates and transforms portraits, characters and artwork with AI."
+  },
+  {
+    id: 115,
+    name: "Dream by WOMBO",
+    category: "Image Generation",
+    url: "https://dream.ai/",
+    pricing: "Freemium",
+    description: "Turns text prompts into AI-generated artwork."
+  },
+  {
+    id: 116,
+    name: "Getimg.ai",
+    category: "Image Generation",
+    url: "https://getimg.ai/",
+    pricing: "Freemium",
+    description: "AI image generation, editing and creative image tools."
+  },
+  {
+    id: 117,
+    name: "Tensor.Art",
+    category: "Image Generation",
+    url: "https://tensor.art/",
+    pricing: "Freemium",
+    description: "Community platform for AI image generation and custom models."
+  },
+  {
+    id: 118,
+    name: "OpenArt",
+    category: "Image Generation",
+    url: "https://openart.ai/",
+    pricing: "Freemium",
+    description: "AI image generation and creative editing platform."
+  },
+  {
+    id: 119,
+    name: "Reve",
+    category: "Image Generation",
+    url: "https://www.reve.art/",
+    pricing: "Freemium",
+    description: "AI image creation platform for turning prompts into visual artwork."
+  },
+  {
+    id: 120,
+    name: "Krea",
+    category: "Image Generation",
+    url: "https://www.krea.ai/",
+    pricing: "Freemium",
+    description: "AI-powered image generation, enhancement and creative tools."
+  },
+  {
+    id: 121,
+    name: "Clipdrop",
+    category: "Image Editing",
+    url: "https://clipdrop.co/",
+    pricing: "Freemium",
+    description: "AI tools for removing backgrounds, cleaning images and editing visuals."
+  },
+  {
+    id: 122,
+    name: "Cleanup.pictures",
+    category: "Image Editing",
+    url: "https://cleanup.pictures/",
+    pricing: "Freemium",
+    description: "Removes unwanted objects and imperfections from images."
+  },
+  {
+    id: 123,
+    name: "Let's Enhance",
+    category: "Image Editing",
+    url: "https://letsenhance.io/",
+    pricing: "Freemium",
+    description: "AI image upscaling and enhancement for sharper visuals."
+  },
+  {
+    id: 124,
+    name: "Magnific AI",
+    category: "Image Editing",
+    url: "https://magnific.ai/",
+    pricing: "Paid",
+    description: "AI image upscaling and detail enhancement platform."
+  },
+  {
+    id: 125,
+    name: "Photoroom",
+    category: "Image Editing",
+    url: "https://www.photoroom.com/",
+    pricing: "Freemium",
+    description: "AI photo editing and background removal for product images."
+  },
+  {
+    id: 126,
+    name: "VanceAI",
+    category: "Image Editing",
+    url: "https://vanceai.com/",
+    pricing: "Freemium",
+    description: "AI tools for image enhancement, sharpening and restoration."
+  },
+  {
+    id: 127,
+    name: "Pixlr",
+    category: "Image Editing",
+    url: "https://pixlr.com/",
+    pricing: "Freemium",
+    description: "Online photo editor with AI-powered image editing features."
+  },
+  {
+    id: 128,
+    name: "Fotor",
+    category: "Image Editing",
+    url: "https://www.fotor.com/",
+    pricing: "Freemium",
+    description: "Photo editing and graphic design tools with AI features."
+  },
+  {
+    id: 129,
+    name: "Upscayl",
+    category: "Image Editing",
+    url: "https://upscayl.org/",
+    pricing: "Free",
+    description: "Free and open-source AI image upscaling application."
+  },
+  {
+    id: 130,
+    name: "Remove.bg",
+    category: "Image Editing",
+    url: "https://www.remove.bg/",
+    pricing: "Freemium",
+    description: "Automatically removes backgrounds from photographs."
+  },
+  {
+    id: 131,
+    name: "Pika",
+    category: "Video Generation",
+    url: "https://pika.art/",
+    pricing: "Freemium",
+    description: "Creates and transforms videos using AI prompts and images."
+  },
+  {
+    id: 132,
+    name: "Luma Dream Machine",
+    category: "Video Generation",
+    url: "https://lumalabs.ai/dream-machine",
+    pricing: "Freemium",
+    description: "Generates cinematic videos from text and image prompts."
+  },
+  {
+    id: 133,
+    name: "Kling AI",
+    category: "Video Generation",
+    url: "https://klingai.com/",
+    pricing: "Freemium",
+    description: "AI video generation platform for realistic scenes and motion."
+  },
+  {
+    id: 134,
+    name: "PixVerse",
+    category: "Video Generation",
+    url: "https://pixverse.ai/",
+    pricing: "Freemium",
+    description: "Creates AI videos from text prompts and images."
+  },
+  {
+    id: 135,
+    name: "Hailuo AI",
+    category: "Video Generation",
+    url: "https://hailuoai.video/",
+    pricing: "Freemium",
+    description: "AI video generation from text and image prompts."
+  },
+  {
+    id: 136,
+    name: "InVideo AI",
+    category: "Video Generation",
+    url: "https://invideo.io/",
+    pricing: "Freemium",
+    description: "Creates videos from prompts, scripts and ideas."
+  },
+  {
+    id: 137,
+    name: "Fliki",
+    category: "Video Generation",
+    url: "https://fliki.ai/",
+    pricing: "Freemium",
+    description: "Turns text and scripts into videos with AI voices."
+  },
+  {
+    id: 138,
+    name: "Steve AI",
+    category: "Video Generation",
+    url: "https://www.steve.ai/",
+    pricing: "Freemium",
+    description: "Creates animated and live-action videos from text."
+  },
+  {
+    id: 139,
+    name: "D-ID",
+    category: "Video Generation",
+    url: "https://www.d-id.com/",
+    pricing: "Freemium",
+    description: "Creates talking-avatar videos from images and text."
+  },
+  {
+    id: 140,
+    name: "Colossyan",
+    category: "Video Generation",
+    url: "https://www.colossyan.com/",
+    pricing: "Paid",
+    description: "Creates AI presenter videos for training and business communication."
+  },
+  {
+    id: 141,
+    name: "Descript",
+    category: "Video Editing",
+    url: "https://www.descript.com/",
+    pricing: "Freemium",
+    description: "Edits video and audio by editing their transcripts."
+  },
+  {
+    id: 142,
+    name: "Wisecut",
+    category: "Video Editing",
+    url: "https://www.wisecut.video/",
+    pricing: "Freemium",
+    description: "Automatically edits videos, removes silences and adds subtitles."
+  },
+  {
+    id: 143,
+    name: "Veed",
+    category: "Video Editing",
+    url: "https://www.veed.io/",
+    pricing: "Freemium",
+    description: "Online video editor with AI subtitles, translation and editing tools."
+  },
+  {
+    id: 144,
+    name: "OpusClip",
+    category: "Video Editing",
+    url: "https://www.opus.pro/",
+    pricing: "Freemium",
+    description: "Turns long videos into short clips for social media."
+  },
+  {
+    id: 145,
+    name: "Captions",
+    category: "Video Editing",
+    url: "https://www.captions.ai/",
+    pricing: "Freemium",
+    description: "AI video editing, captions and talking-video creation."
+  },
+  {
+    id: 146,
+    name: "Munch",
+    category: "Video Editing",
+    url: "https://www.getmunch.com/",
+    pricing: "Paid",
+    description: "Finds engaging moments in long videos and creates short clips."
+  },
+  {
+    id: 147,
+    name: "Gling",
+    category: "Video Editing",
+    url: "https://gling.ai/",
+    pricing: "Freemium",
+    description: "Automatically removes silences and unwanted takes from videos."
+  },
+  {
+    id: 148,
+    name: "Vizard",
+    category: "Video Editing",
+    url: "https://vizard.ai/",
+    pricing: "Freemium",
+    description: "Repurposes long videos into short social media clips."
+  },
+  {
+    id: 149,
+    name: "Submagic",
+    category: "Video Editing",
+    url: "https://www.submagic.co/",
+    pricing: "Freemium",
+    description: "Creates captions and enhances short-form videos with AI."
+  },
+  {
+    id: 150,
+    name: "Kapwing",
+    category: "Video Editing",
+    url: "https://www.kapwing.com/",
+    pricing: "Freemium",
+    description: "Online video editor with AI-assisted editing and subtitle tools."
   }
+
 ];
