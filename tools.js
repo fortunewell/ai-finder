@@ -399,7 +399,7 @@ window.AI_TOOLS = [
     url: "https://deepmind.google/models/veo/",
     pricing: "Freemium",
     description: "Google's generative video model for creating video clips from text and images."
-  }
+  },
 
   {
     id: 51,
