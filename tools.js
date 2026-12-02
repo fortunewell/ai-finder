@@ -1199,6 +1199,408 @@ window.AI_TOOLS = [
     url: "https://www.kapwing.com/",
     pricing: "Freemium",
     description: "Online video editor with AI-assisted editing and subtitle tools."
+  },
+
+  {
+    id: 151,
+    name: "ElevenLabs",
+    category: "Audio & Voice",
+    url: "https://elevenlabs.io/",
+    pricing: "Freemium",
+    description: "AI voice generation, text-to-speech, dubbing and voice cloning."
+  },
+  {
+    id: 152,
+    name: "Murf AI",
+    category: "Audio & Voice",
+    url: "https://murf.ai/",
+    pricing: "Freemium",
+    description: "Creates realistic AI voiceovers for videos, presentations and learning."
+  },
+  {
+    id: 153,
+    name: "Speechify",
+    category: "Audio & Voice",
+    url: "https://speechify.com/",
+    pricing: "Freemium",
+    description: "Converts written text into natural-sounding speech."
+  },
+  {
+    id: 154,
+    name: "PlayHT",
+    category: "Audio & Voice",
+    url: "https://play.ht/",
+    pricing: "Freemium",
+    description: "AI text-to-speech and voice generation platform."
+  },
+  {
+    id: 155,
+    name: "Resemble AI",
+    category: "Audio & Voice",
+    url: "https://www.resemble.ai/",
+    pricing: "Paid",
+    description: "AI voice cloning and synthetic speech generation."
+  },
+  {
+    id: 156,
+    name: "Adobe Podcast",
+    category: "Audio & Voice",
+    url: "https://podcast.adobe.com/",
+    pricing: "Freemium",
+    description: "AI-powered speech enhancement and podcast recording tools."
+  },
+  {
+    id: 157,
+    name: "Auphonic",
+    category: "Audio & Voice",
+    url: "https://auphonic.com/",
+    pricing: "Freemium",
+    description: "Automatically improves audio levels, noise and speech quality."
+  },
+  {
+    id: 158,
+    name: "Krisp",
+    category: "Audio & Voice",
+    url: "https://krisp.ai/",
+    pricing: "Freemium",
+    description: "AI noise cancellation for calls, meetings and recordings."
+  },
+  {
+    id: 159,
+    name: "Suno",
+    category: "Audio & Voice",
+    url: "https://suno.com/",
+    pricing: "Freemium",
+    description: "Generates original songs and music from text descriptions."
+  },
+  {
+    id: 160,
+    name: "Udio",
+    category: "Audio & Voice",
+    url: "https://www.udio.com/",
+    pricing: "Freemium",
+    description: "Creates AI-generated songs and musical compositions."
+  },
+  {
+    id: 161,
+    name: "Amazon CodeWhisperer",
+    category: "Coding",
+    url: "https://aws.amazon.com/q/developer/",
+    pricing: "Freemium",
+    description: "AI coding assistance for developers working with AWS and other tools."
+  },
+  {
+    id: 162,
+    name: "Tabnine",
+    category: "Coding",
+    url: "https://www.tabnine.com/",
+    pricing: "Freemium",
+    description: "AI code completion and assistance for software development."
+  },
+  {
+    id: 163,
+    name: "Sourcegraph Cody",
+    category: "Coding",
+    url: "https://sourcegraph.com/cody",
+    pricing: "Freemium",
+    description: "AI coding assistant that helps understand and write code."
+  },
+  {
+    id: 164,
+    name: "CodeRabbit",
+    category: "Coding",
+    url: "https://www.coderabbit.ai/",
+    pricing: "Freemium",
+    description: "AI-powered code reviews and pull request feedback."
+  },
+  {
+    id: 165,
+    name: "Continue",
+    category: "Coding",
+    url: "https://www.continue.dev/",
+    pricing: "Free",
+    description: "Open-source AI coding assistant for developer environments."
+  },
+  {
+    id: 166,
+    name: "Blackbox AI",
+    category: "Coding",
+    url: "https://www.blackbox.ai/",
+    pricing: "Freemium",
+    description: "AI coding assistant for generating, explaining and searching code."
+  },
+  {
+    id: 167,
+    name: "v0",
+    category: "Coding",
+    url: "https://v0.app/",
+    pricing: "Freemium",
+    description: "Generates user interfaces and application code from prompts."
+  },
+  {
+    id: 168,
+    name: "Codeium",
+    category: "Coding",
+    url: "https://codeium.com/",
+    pricing: "Freemium",
+    description: "AI-assisted code completion and software development tools."
+  },
+  {
+    id: 169,
+    name: "AskCodi",
+    category: "Coding",
+    url: "https://www.askcodi.com/",
+    pricing: "Freemium",
+    description: "AI assistant for code generation, explanations and development tasks."
+  },
+  {
+    id: 170,
+    name: "Mutable AI",
+    category: "Coding",
+    url: "https://mutable.ai/",
+    pricing: "Freemium",
+    description: "AI-assisted code generation, documentation and software development."
+  },
+  {
+    id: 171,
+    name: "Consensus",
+    category: "Research",
+    url: "https://consensus.app/",
+    pricing: "Freemium",
+    description: "Searches scientific research papers and summarizes evidence."
+  },
+  {
+    id: 172,
+    name: "ResearchRabbit",
+    category: "Research",
+    url: "https://www.researchrabbit.ai/",
+    pricing: "Free",
+    description: "Discovers academic papers and maps connections between research."
+  },
+  {
+    id: 173,
+    name: "Scite",
+    category: "Research",
+    url: "https://scite.ai/",
+    pricing: "Freemium",
+    description: "Helps researchers evaluate scientific citations and supporting evidence."
+  },
+  {
+    id: 174,
+    name: "Elicit",
+    category: "Research",
+    url: "https://elicit.com/",
+    pricing: "Freemium",
+    description: "Uses AI to find and analyze academic research papers."
+  },
+  {
+    id: 175,
+    name: "Scholarcy",
+    category: "Research",
+    url: "https://www.scholarcy.com/",
+    pricing: "Freemium",
+    description: "Summarizes research papers and extracts important findings."
+  },
+  {
+    id: 176,
+    name: "Semantic Scholar",
+    category: "Research",
+    url: "https://www.semanticscholar.org/",
+    pricing: "Free",
+    description: "AI-powered academic search engine for scientific literature."
+  },
+  {
+    id: 177,
+    name: "Connected Papers",
+    category: "Research",
+    url: "https://www.connectedpapers.com/",
+    pricing: "Freemium",
+    description: "Visualizes connections between academic papers and research topics."
+  },
+  {
+    id: 178,
+    name: "Explainpaper",
+    category: "Research",
+    url: "https://www.explainpaper.com/",
+    pricing: "Freemium",
+    description: "Helps users understand difficult academic papers through explanations."
+  },
+  {
+    id: 179,
+    name: "ChatPDF",
+    category: "Research",
+    url: "https://www.chatpdf.com/",
+    pricing: "Freemium",
+    description: "Lets users ask questions and get answers from PDF documents."
+  },
+  {
+    id: 180,
+    name: "Humata AI",
+    category: "Research",
+    url: "https://www.humata.ai/",
+    pricing: "Freemium",
+    description: "Analyzes documents and answers questions about their contents."
+  },
+  {
+    id: 181,
+    name: "Zapier",
+    category: "Business",
+    url: "https://zapier.com/",
+    pricing: "Freemium",
+    description: "Automates workflows between thousands of apps, including AI services."
+  },
+  {
+    id: 182,
+    name: "Make",
+    category: "Business",
+    url: "https://www.make.com/",
+    pricing: "Freemium",
+    description: "Visual automation platform for connecting apps and building workflows."
+  },
+  {
+    id: 183,
+    name: "n8n",
+    category: "Business",
+    url: "https://n8n.io/",
+    pricing: "Freemium",
+    description: "Workflow automation platform with AI integrations and self-hosting options."
+  },
+  {
+    id: 184,
+    name: "Bardeen",
+    category: "Business",
+    url: "https://www.bardeen.ai/",
+    pricing: "Freemium",
+    description: "Automates repetitive browser and business tasks with AI."
+  },
+  {
+    id: 185,
+    name: "Motion",
+    category: "Business",
+    url: "https://www.usemotion.com/",
+    pricing: "Paid",
+    description: "AI-powered scheduling, task management and project planning."
+  },
+  {
+    id: 186,
+    name: "Reclaim AI",
+    category: "Business",
+    url: "https://reclaim.ai/",
+    pricing: "Freemium",
+    description: "Automatically schedules tasks, habits and meetings around calendars."
+  },
+  {
+    id: 187,
+    name: "ClickUp",
+    category: "Business",
+    url: "https://clickup.com/",
+    pricing: "Freemium",
+    description: "Project management and productivity platform with AI features."
+  },
+  {
+    id: 188,
+    name: "Notion AI",
+    category: "Business",
+    url: "https://www.notion.com/product/ai",
+    pricing: "Paid",
+    description: "AI assistance for writing, searching and organizing workspace information."
+  },
+  {
+    id: 189,
+    name: "Fireflies.ai",
+    category: "Business",
+    url: "https://fireflies.ai/",
+    pricing: "Freemium",
+    description: "Records, transcribes and summarizes online meetings."
+  },
+  {
+    id: 190,
+    name: "Fathom",
+    category: "Business",
+    url: "https://fathom.video/",
+    pricing: "Freemium",
+    description: "AI meeting assistant that records and summarizes video calls."
+  },
+  {
+    id: 191,
+    name: "Tidio",
+    category: "Business",
+    url: "https://www.tidio.com/",
+    pricing: "Freemium",
+    description: "Customer support platform with AI-powered chatbots."
+  },
+  {
+    id: 192,
+    name: "Intercom",
+    category: "Business",
+    url: "https://www.intercom.com/",
+    pricing: "Paid",
+    description: "Customer messaging and AI support automation platform."
+  },
+  {
+    id: 193,
+    name: "Botpress",
+    category: "Business",
+    url: "https://botpress.com/",
+    pricing: "Freemium",
+    description: "Builds AI chatbots and conversational assistants for businesses."
+  },
+  {
+    id: 194,
+    name: "Manychat",
+    category: "Business",
+    url: "https://manychat.com/",
+    pricing: "Freemium",
+    description: "Automates customer conversations across messaging and social platforms."
+  },
+  {
+    id: 195,
+    name: "Landbot",
+    category: "Business",
+    url: "https://landbot.io/",
+    pricing: "Freemium",
+    description: "Creates conversational chatbots for websites and messaging channels."
+  },
+  {
+    id: 196,
+    name: "Jotform AI",
+    category: "Business",
+    url: "https://www.jotform.com/ai/",
+    pricing: "Freemium",
+    description: "AI-powered form creation, workflow automation and data collection."
+  },
+  {
+    id: 197,
+    name: "Beautiful.ai",
+    category: "Business",
+    url: "https://www.beautiful.ai/",
+    pricing: "Paid",
+    description: "Creates professional presentations with AI-assisted design."
+  },
+  {
+    id: 198,
+    name: "Gamma",
+    category: "Business",
+    url: "https://gamma.app/",
+    pricing: "Freemium",
+    description: "Creates presentations, documents and webpages using AI."
+  },
+  {
+    id: 199,
+    name: "Taskade",
+    category: "Business",
+    url: "https://www.taskade.com/",
+    pricing: "Freemium",
+    description: "AI-powered workspace for tasks, projects and collaborative workflows."
+  },
+  {
+    id: 200,
+    name: "Airtable",
+    category: "Business",
+    url: "https://www.airtable.com/",
+    pricing: "Freemium",
+    description: "Organizes business data and workflows with AI-powered features."
   }
+  
 
 ];
